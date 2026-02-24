@@ -1,0 +1,28 @@
+name: rede_habit_frontend
+description: App social de habitos em Flutter
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  provider: ^6.1.2
+  intl: ^0.19.0
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.7.0
+  google_fonts: ^6.2.1
+  image_picker: ^1.1.2
+  file_picker: ^8.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

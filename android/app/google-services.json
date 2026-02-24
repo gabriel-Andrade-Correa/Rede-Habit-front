@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "27131226337",
+    "project_id": "habit-social-app-e99fd",
+    "storage_bucket": "habit-social-app-e99fd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:27131226337:android:c9026bb93627f8e1a2efa0",
+        "android_client_info": {
+          "package_name": "com.example.rede_habit_frontend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAi5aF2W1tqUyPpcyJCjvi3mzuBKfE4dNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
